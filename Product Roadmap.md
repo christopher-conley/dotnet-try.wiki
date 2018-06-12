@@ -74,3 +74,9 @@ To enable this scenario, we are exploring the ability to save their work to a re
 ## Work Locally 
 - [ ] It is important to us that you can effortlessly take your code with you from browser to desktop. As a result, we want a user to be able to open their code from a Try .NET to Visual Studio or Code. 
     - :tophat: One click to Visual Studio or  Code:  Once a user has completed their work using Try .NET it is our goal to provide them with the ability to open in their work in an editor with a click of a button.
+
+# Summary
+
+These are examples of the work we will be focusing on to improve the Try .NET experience this year. As you know, plans may shift, and we might make changes to our product roadmap over the year.
+
+As always we welcome suggestions and feedback.
