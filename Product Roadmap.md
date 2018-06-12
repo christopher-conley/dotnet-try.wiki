@@ -49,16 +49,28 @@ Users do expect some basic attributes, with their online developer experiences. 
 - :hammer: Support for .NET Core applications.
     - [x] Console Application.
     - :hammer: ASP.NET Core application.
+- [ ] **Basic** multifile support
 - [ ] Multiple language support.
 - :hammer: Cross browser support.
 - [ ] Support for 3rd party libraries.
 - [ ] Mobile Support - Try .NET working on mobile.
 
+
 # Simple to Embed 
 We built Try .NET to enable great experiences for users to easily engage with .NET code in the browser. As we grow, we want to allow content developers to embed Try .NET content on to their sites easily. 
-- :hammer: Create a sign up proceess 
+- [ ] Create a sign up proceess 
 - [ ] Try .NET API
-- [x] Just an **iframe**: Just an iframe: iframes are heart the acquisition process. You can see our current embed story here. Over the course of this year, it is our goal to continue to simplify and improve our embed story.
+- :hammer: Just an **iframe**: iframes are the heart of our acquisition process. You can see our current embed story [here](https://try.dot.net/docs); which we are looking to make easier. Over the course of this year, it is our goal to continue to simplify and improve our embed story.
 - [ ] Try .NET documenation: We are committed to creating proper developer documentation.  It is essential that our developers have the support they need to get up and running with our services quickly.
 
 # Smooth Transition(*save and work locally*)
+Starting or trying out .NET code in the browser is exciting and we are glad that we can support you in your journey.  We want to make sure as you continue to write code using Try .NET, that you can easily save your work and open it locally on your machine. 
+
+## Save 
+- [ ] Persistent work: Try .NET uses cases are growing beyond simple console applications. Users in the future will be able to finish a tutorial over time, and as a result, we want to make sure that they can easily save their work.
+To enable this scenario, we are exploring the ability to save their work to a repo or online file hosting service. 
+    - [ ] Save to GitHub 
+    - [ ] Save to file hosting service
+## Work Locally 
+- [ ] It is important to us that you can effortlessly take your code with you from browser to desktop. As a result, we want a user to be able to open their code from a Try .NET to Visual Studio or Code. 
+    - :tophat: One click to Visual Studio or  Code:  Once a user has completed their work using Try .NET it is our goal to provide them with the ability to open in their work in an editor with a click of a button.
