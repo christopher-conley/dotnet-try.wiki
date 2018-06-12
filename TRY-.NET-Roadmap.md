@@ -23,7 +23,7 @@ As we explore the next iteration of the service, we have created a set of themes
 
 - **Friction-free Exploration**: Try .NET  was created to enable users to test and explore .NET core in the browser.   In September 2017, we launched the first login-free Try .NET experience across docs.microsoft.com including [quick starts](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/) and [reference documentation](https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netcore-2.1). Over the course of the year, we will continue to expand these experiences across docs and 3rd party documentation.
 - **Simple to Embed**: As we grow our customer and user base, we want to enable seamless end to end experiences. It is not only essential for us to create friction-free user experiences but, to allow all .NET content developers to embed Try .NET easily to their documentation, blogs or websites. 
-- **Smooth transition to tools and services**: Getting started, exploring and testing with Try .NET is excellent. As a service, we want to enable our users to save their work to smoothly to repo or storage of your choice or easily open up their code in an editor(E.g. Code or VS).
+- **Smooth transition (*Save and work locally*)**: Getting started, exploring and testing with Try .NET is excellent. As a service, we want to enable our users to save their work to smoothly toa repo or storage of your choice or easily open up their code in an editor(E.g. Code or VS).
 
 # Friction-free Exploration 
 
@@ -55,4 +55,4 @@ Users do expect some basic attributes, with their online developer experiences. 
 
 # Simple to Embed 
 
-# Smooth Transition to tools and services
+# Smooth Transition(*Save and work locally*)
