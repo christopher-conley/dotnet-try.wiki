@@ -41,7 +41,9 @@ We still have a so much more we are eager to get done. Our community has asked f
 Users do expect some basic attributes, with their online developer experiences. The goals of these features are to make the transition to a local editor as comfortable as possible.
 
 - [x] IntelliSense.
-- [x] Gist Support.
+- :hammer: GitHub Integration.
+    - [x] Gist Support
+    - [ ] Load .NET Core project repo
 - [x] Set Custom themes.
 - [x] Use predefined VS Code themes. 
 - :hammer: Support for .NET Core applications.
@@ -53,5 +55,10 @@ Users do expect some basic attributes, with their online developer experiences. 
 - [ ] Mobile Support - Try .NET working on mobile.
 
 # Simple to Embed 
+We built Try .NET to enable great experiences for users to easily engage with .NET code in the browser. As we grow, we want to allow content developers to embed Try .NET content on to their sites easily. 
+- :hammer: Create a sign up proceess 
+- [ ] Try .NET API
+- [x] Just an **iframe**: Just an iframe: iframes are heart the acquisition process. You can see our current embed story here. Over the course of this year, it is our goal to continue to simplify and improve our embed story.
+- [ ] Try .NET documenation: We are committed to creating proper developer documentation.  It is essential that our developers have the support they need to get up and running with our services quickly.
 
-# Smooth Transition(*Save and work locally*)
+# Smooth Transition(*save and work locally*)
