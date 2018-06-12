@@ -68,7 +68,7 @@ Starting or trying out .NET code in the browser is exciting and we are glad that
 - [ ] Persistent work: Try .NET uses cases are growing beyond simple console applications. Users in the future will be able to finish a tutorial over time, and as a result, we want to make sure that they can easily save their work.
 To enable this scenario, we are exploring the ability to save their work to a repo or online file hosting service. 
     - [ ] Save to GitHub 
-    - [ ] Save to file hosting service
+    - [ ] Save to file hosting service. For example OneDrive.
 ## Work Locally 
 - [ ] It is important to us that you can effortlessly take your code with you from browser to desktop. As a result, we want a user to be able to open their code from a Try .NET to Visual Studio or Code. 
     - :tophat: One click to Visual Studio or  Code:  Once a user has completed their work using Try .NET it is our goal to provide them with the ability to open in their work in an editor with a click of a button.
