@@ -1,5 +1,4 @@
-## Roadmap Overview 
----------------------
+# Product Roadmap Overview 
 
 
 | Icon          | Description   |
@@ -7,7 +6,6 @@
 | Completed     | Check mark    |
 | Not Started   | No check      |
 | In progress   | :hammer:      |
-| blocked       | :key:         |
 | Stretch goal  | :tophat:      |
 
 ## Try .NET Roadmap 2018 
