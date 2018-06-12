@@ -27,7 +27,6 @@ As we explore the next iteration of the service, we have created a set of themes
 
 # Friction-free Exploration 
 
-
 From the begin(September 2017), we have worked to create easy ways for developers to explore and test .NET code in the browser.  For example, over the past six months, we have focused on supporting multiple console applications(*see image A and B*).  
 
 ![image A](https://user-images.githubusercontent.com/2546640/31156287-a357ca5e-a881-11e7-88b9-100d09712a40.gif)
