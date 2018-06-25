@@ -11,7 +11,7 @@
 ## Try .NET Roadmap 2018 
 ----------------------------
 
-In 2017 we did a limited preview of Try .NET on docs.microsoft.com. Try .NET is a an inline code runner, the scratchpad that enables people to experiment and learn .NET Core in the browser. 
+In 2017 we did a limited preview of Try .NET on docs.microsoft.com. Try .NET is an inline code runner,  and scratchpad that enables people to experiment and learn .NET Core in the browser. 
 
 *Note: Currently Try.NET only supports C#, but we plan to support F# and VB in the near future.*
 
