@@ -47,7 +47,7 @@ Users do expect some basic attributes, with their online developer experiences. 
 - :hammer: Support for .NET Core applications.
     - [x] Console Application.
     - :hammer: ASP.NET Core application.
-- [ ] **Basic** multifile support
+- [x] **Basic** multifile support
 - [ ] Multiple language support.
 - :hammer: Cross browser support.
 - [ ] Support for 3rd party libraries.
