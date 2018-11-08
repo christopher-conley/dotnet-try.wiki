@@ -17,6 +17,7 @@ In 2017 we did a limited preview of Try .NET on docs.microsoft.com. Try .NET is 
 
 As we explore the next iteration of the service, we have created a set of themes that will work towards to provide value to our users. 
 
+
 # Try .NET Themes 
 
 - **Friction-free Exploration**: Try .NET  was created to enable users to test and explore .NET core in the browser.   In September 2017, we launched the first login-free Try .NET experience across docs.microsoft.com including [quick starts](https://docs.microsoft.com/en-us/dotnet/csharp/quick-starts/) and [reference documentation](https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netcore-2.1). Over the course of the year, we will continue to expand these experiences across docs and 3rd party documentation.
@@ -56,10 +57,10 @@ Users do expect some basic attributes, with their online developer experiences. 
 
 # Simple to Embed 
 We built Try .NET to enable great experiences for users to easily engage with .NET code in the browser. As we grow, we want to allow content developers to embed Try .NET content on to their sites easily. 
-- [ ] Create a sign up process 
-- [ ] Try .NET API
-- :hammer: Just an **iframe**: iframes are the heart of our acquisition process. You can see our current embed story [here](https://try.dot.net/docs); which we are looking to make easier. Over the course of this year, it is our goal to continue to simplify and improve our embed story.
-- [ ] Try .NET documentation: We are committed to creating proper developer documentation.  It is essential that our developers have the support they need to get up and running with our services quickly.
+- :hammer: Create a sign up process 
+- :hammer: Try .NET API
+- :hammer: Just an **iframe**: iframes are the heart of our acquisition process. You can see our current embed story [here](https://www.microsoft.com/net/platform/try-dotnet); which we are looking to make easier. Over the course of this year, it is our goal to continue to simplify and improve our embed story.
+- :hammer: Try .NET documentation: We are committed to creating proper developer documentation.  It is essential that our developers have the support they need to get up and running with our services quickly.
 
 # Smooth Transition (*save and work locally*)
 Starting or trying out .NET code in the browser is exciting and we are glad that we can support you in your journey.  We want to make sure as you continue to write code using Try .NET, that you can easily save your work and open it locally on your machine. 
