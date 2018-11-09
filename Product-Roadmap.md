@@ -37,7 +37,7 @@ We still have a so much more we are eager to get done. Our community has asked f
 
 ## Basics 
 
-Users do expect some basic attributes, with their online developer experiences. The goals of these features are to make the transition to a local editor as comfortable as possible.
+Users do expect some basic features, with their online developer experiences. The goals of these features are to make the transition to a local editor as comfortable as possible.
 
 - [x] IntelliSense.
 - :hammer: GitHub Integration.
@@ -56,7 +56,7 @@ Users do expect some basic attributes, with their online developer experiences. 
 
 
 # Simple to Embed 
-We built Try .NET to enable great experiences for users to easily engage with .NET code in the browser. As we grow, we want to allow content developers to embed Try .NET content on to their sites easily. 
+We built [Try.NET](https://www.microsoft.com/net/platform/try-dotnet) to enable great experiences for users to easily engage with .NET code in the browser. As we grow, we want to allow content developers to embed [Try .NET](https://www.microsoft.com/net/platform/try-dotnet) content on to their sites easily. 
 - :hammer: Create a sign up process 
 - :hammer: Try .NET API
 - :hammer: Just an **iframe**: iframes are the heart of our acquisition process. You can see our current embed story [here](https://www.microsoft.com/net/platform/try-dotnet); which we are looking to make easier. Over the course of this year, it is our goal to continue to simplify and improve our embed story.
