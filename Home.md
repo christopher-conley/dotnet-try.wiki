@@ -3,6 +3,9 @@
 
 [Try .NET]((https://dotnet.microsoft.com/platform/try-dotnet)) is a set of tools that enable users to create interactive developer experiences for their customers/ readers. The goals Try .NET is allow for users to try code samples, snippets, and packages without having to install all the requirements on their machine.
 
+In the document below we have described a set of initiatives/ goals we intend to go after throughout the year. In the upcoming months, we will understand the problem and come up with potential solutions before scheduling any feature work.  As a result, some of our goals might change. We will always try out best to keep our customers updated on our progress, and look forward to your feedback. 
+
+
 ## Progress Annotation 
 
 | Icon          | Description   |
@@ -38,6 +41,6 @@ Support for 3rd party intergation
 List of areas we are looking for community support. 
 
 #### Summary 
-Please note these are just examples of what we plan to work on in the next 6 -12 months. We always try our best to keep you up to date and change based on our customers feedback. 
+Please note these are just examples of what we plan to work on in the next 6 -12 months. We always try our best to keep you up to date and may make changes based on our customers feedback. 
 
 *Note: If you stumble across this between 2/4/19- 2/6/19 you are looking at draft.*
