@@ -28,7 +28,7 @@ In the document below we have described a set of initiatives/ goals we intend to
 ### Scenarios 
 Below arew list of scenarios that we are currently exploring. 
 
-**Actor Lists**
+**List of Actors**
 
 | Actor         | Goals         |
 | ------------- | ------------- |
