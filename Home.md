@@ -29,6 +29,7 @@ In the document below we have described a set of initiatives/ goals we intend to
 Below arew list of scenarios that we are currently exploring. 
 
 **Actor Lists**
+
 | Actor         | Goals         |
 | ------------- | ------------- |
 | Content Author| An individual creating developer interactive documentation. For example blogs, workshops, online tutorials etc.|
