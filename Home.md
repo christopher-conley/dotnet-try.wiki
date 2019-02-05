@@ -26,7 +26,14 @@ In the document below we have described a set of initiatives/ goals we intend to
 - Grow contributors
 - Mobile Support
 ### Scenarios 
-List of scenarios we are going after. 
+Below arew list of scenarios that we are currently exploring. 
+
+**Actor Lists**
+| Actor         | Goals         |
+| ------------- | ------------- |
+| Content Author|An individual creating developer interactive documentation. For example blogs, workshops, online tutorials etc.|
+| User          |Anyone individual using documentation that is Try .NET enabled.|
+| Try .NET      |A set of tools that enable content authors to create interactive developer documentation. With these sets of tools, the content author can embed runnable code snippets on their blogs, create self-contained.|
 ### Fundamentals 
 What works out of the box and interation plans
 ### Language Support
