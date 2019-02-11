@@ -34,7 +34,7 @@ Below arew list of scenarios that we are currently exploring.
 | ------------- | ------------- |
 | Content Author| An individual creating developer interactive documentation. For example blogs, workshops, online tutorials etc.|
 | User          | Anyone individual using documentation that is Try .NET enabled.|
-| Try .NET      | A set of tools that enable content authors to create interactive developer documentation. With these sets of tools, the content author can embed runnable code snippets on their blogs, create self-contained.|
+| Try .NET      | A set of tools that enable content authors to create interactive developer documentation. With these set of tools, the content author can embed runnable code snippets on their websites, create 3rd party plugins, and other developer documentation.|
 ### Fundamentals 
 What works out of the box and interation plans
 ### Language Support
