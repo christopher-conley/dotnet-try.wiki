@@ -17,29 +17,29 @@ In the document below we have described a set of initiatives/ goals we intend to
 | Stretch goal  | :tophat:      |
 
 ### Themes
-- Documentation Intergration 
+- Documentation Integration 
 - Code first documentation
-- Verfication 
+- Verification 
 - Rich APIs experiences
-- Continued Integration with popular third party platforms. 
+- Continued Integration with popular third-party platforms. 
 - Grow language Support 
 - Grow contributors
 - Mobile Support
 ### Scenarios 
-Below arew list of scenarios that we are currently exploring.
+Below is a list of scenarios that we are currently exploring.
 
 **List of Actors**
 
 | Actor         | Goals         |
 | ------------- | ------------- |
-| Content Author| An individual creating developer interactive documentation. For example blogs, workshops, online tutorials etc.|
+| Content Author| An individual creating developer interactive documentation. For example blogs, workshops, online tutorials, etc.|
 | User          | Anyone individual using documentation that is Try .NET enabled.|
 | Try .NET      |With these set of tools, the content author can embed runnable code snippets on their websites, create 3rd party plugins, and other developer documentation.|
  
 ### Fundamentals 
-What works out of the box and interation plans
+What works out of the box and interaction plans
 ### Language Support
-Growing lanaguage support
+Growing language support
 
 ### UX Improvements
 UI improvements 
@@ -50,6 +50,6 @@ Support for 3rd party intergation
 List of areas we are looking for community support. 
 
 #### Summary 
-Please note these are just examples of what we plan to work on in the next 6 -12 months. We always try our best to keep you up to date and may make changes based on our customers feedback. 
+Please note these are just examples of what we plan to work on in the next 6 -12 months. We always try our best to keep you up to date and may make changes based on our customer's feedback. 
 
-*Note: If you stumble across this between 2/11/19- 2/21/19 you are looking at draft.*
+*Note: If you stumble across this between 2/11/19- 2/21/19 you are looking at the draft.*
