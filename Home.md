@@ -50,6 +50,6 @@ Support for 3rd party intergation
 List of areas we are looking for community support. 
 
 #### Summary 
-Please note these are just examples of what we plan to work on in the next 6 -12 months. We always try our best to keep you up to date and may make changes based on our customer's feedback. 
+These are just examples of what we plan to work on in the next 6 -12 months. We always try our best to keep you up to date and may make changes based on our customer's feedback. 
 
-*Note: If you stumble across this between 2/11/19- 2/21/19 you are looking at the draft.*
+**Please Note: That the Try .NET tool has had complete overhaul over the past few months.  As a result, we will be updating our Wiki and roadmaps to reflect the exciting times we have ahead. Thank you, and please do keep an eye on our repo.**
