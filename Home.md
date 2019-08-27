@@ -14,5 +14,5 @@
 * [FAQ](https://github.com/dotnet/try/wiki/FAQ)
 
 # Issues
-* [Know Issues](https://github.com/dotnet/try/labels/Know%20Issue)
+* [Known Issues](https://github.com/dotnet/try/labels/Known%20Issue)
 * [Known Issues on Samples Repos](https://github.com/dotnet/try-samples/labels/Known%20Issue)

@@ -1,8 +1,10 @@
 # How to contribute
 
-The easiest ways to contribute is to check out our GitHub issues and look for the [help wanted](https://github.com/dotnet/try/labels/help%20wanted) or [good first issue](https://github.com/dotnet/try/labels/good%20first%20issue) request labels.  
+The easiest way to contribute is to check out our GitHub issues and look for the [help wanted](https://github.com/dotnet/try/labels/help%20wanted) or [good first issue](https://github.com/dotnet/try/labels/good%20first%20issue) labels.  
 
-At this time we will be prioritizing PRs that reference a help wanted or good first issue labeled issue. For any contributions beyond the level of bug fix must be discussed with the team.
+At this time we will be **prioritizing** PRs that reference a [help wanted](https://github.com/dotnet/try/labels/help%20wanted) or [good first issue](https://github.com/dotnet/try/labels/good%20first%20issue) labeled issue. 
+
+For any contributions beyond the level of bug fix must be discussed with the team.
 
 Before submitting a feature or substantial code contribution please discuss it with the team and ensure it follows the [project roadmap]().
 
