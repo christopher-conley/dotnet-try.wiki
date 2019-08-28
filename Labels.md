@@ -1,10 +1,10 @@
 # Labels Breakdown
 
-The dotnet/try repo leverage a set of labels to help the interactive team to categorize and prioritize issues.
+The dotnet/try repo leverages a set of labels to help the team to categorize and prioritize issues.
 
 
 ## [Bugs](https://github.com/dotnet/try/labels/bug)
-If you see a bug please let us know by opening a [issue](https://github.com/dotnet/try/issues).
+If you see a bug please let us know by opening an [issue](https://github.com/dotnet/try/issues).
   
 Once a bug is confirmed, a member of the team will label it as a bug and added any additional notes and labels. 
 
@@ -16,7 +16,20 @@ Thanks for being a part on the Try .NET journey. :joy_cat: Before you submit a P
 
 ### Identifying PRs 
 
-Please look out for the [help wanted](https://github.com/dotnet/try/labels/help%20wanted) or [good first issue](https://github.com/dotnet/try/labels/good%20first%20issue) labels.
+Please lookout for the [help wanted](https://github.com/dotnet/try/labels/help%20wanted) or [good first issue](https://github.com/dotnet/try/labels/good%20first%20issue) labels.
 
+For any PR beyond the level of bug fix must be discussed with the team. 
 
 ## Features
+The following labels are feature-related:
+- [Feature Specification](): Describes features discussed and approved by the team.
+- [Feature Suggestions](https://github.com/dotnet/try/issues?q=Feature+label%3A%22Feature+Suggestions%22): Describes a feature under consideration.
+- [Community Suggestions](https://github.com/dotnet/try/issues?q=Feature+label%3A%22Community+Suggestions%22): Feature suggestions from the community. 
+- [Design Notes](https://github.com/dotnet/try/labels/Design%20Notes): Provides additional design notes if needed.
+- [Storyboard](https://github.com/dotnet/try/labels/Storyboard): Describes the themes and user experiences. 
+
+## Known Issues
+Describes all known issues with possible [workarounds](https://github.com/dotnet/try-samples/issues?q=is%3Aissue+is%3Aopen+label%3AWorkaround).
+* [Known Issues](https://github.com/dotnet/try/labels/Known%20Issue)
+* [Known Issues on Samples Repos](https://github.com/dotnet/try-samples/labels/Known%20Issue)
+
