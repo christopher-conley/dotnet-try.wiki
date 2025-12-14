@@ -1,8 +1,8 @@
 # How to contribute
 
-The easiest way to contribute is to check out our GitHub issues and look for the [help wanted](https://github.com/dotnet/try/labels/help%20wanted) or [good first issue](https://github.com/dotnet/try/labels/good%20first%20issue) labels.  
+The easiest way to contribute is to check out our GitHub issues and look for the [help wanted](https://github.com/christopher-conley/dotnet-try/labels/help%20wanted) or [good first issue](https://github.com/christopher-conley/dotnet-try/labels/good%20first%20issue) labels.  
 
-At this time we will be **prioritizing** PRs that reference a [help wanted](https://github.com/dotnet/try/labels/help%20wanted) or [good first issue](https://github.com/dotnet/try/labels/good%20first%20issue) labeled issue. 
+At this time we will be **prioritizing** PRs that reference a [help wanted](https://github.com/christopher-conley/dotnet-try/labels/help%20wanted) or [good first issue](https://github.com/christopher-conley/dotnet-try/labels/good%20first%20issue) labeled issue. 
 
 For any contributions beyond the level of bug fix must be discussed with the team.
 
@@ -18,5 +18,5 @@ Try .NET project is a member of the .NET Foundation and follows the same develop
 
 ### Creating New Issue
 
-Please file all new [issues here](https://github.com/dotnet/try/issues/new/choose) 
+Please file all new [issues here](https://github.com/christopher-conley/dotnet-try/issues/new/choose) 
  
